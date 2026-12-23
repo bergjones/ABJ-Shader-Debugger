@@ -1,10 +1,10 @@
 ***LATEST UPDATE ***
 
 ###
-Stable Neo-Hookean TR-BDF2 Continuum Physics with JAX Differentiation
+Stable Neo-Hookean TR-BDF2 Soft Body Physics with JAX Differentiation
 ###
 
-The latest update to ABJ Shader Debugger demonstrates stable neo-hookean, tr-bdf2 stimestep continuum physics built upon the idea of using JAX JIT for differentiating parameters. Demonstrated on a sphere dropping onto a plane, the volume preservation and adjustable, high TR-BDF2 excitability are evident. While there is self-collision, the sphere is simulated as a plain sphere and the displacement is added in shader space. My plans for the future are first of all moving to an signed distance field SDF sphere instead of polygon for faster speeds and the possibility of far more verts in the sim as well as working on arbitrary collisions.
+The latest update to ABJ Shader Debugger demonstrates stable neo-hookean, tr-bdf2 stimestep soft body physics built upon the idea of using JAX JIT for differentiating parameters. Demonstrated on a sphere dropping onto a plane, the volume preservation and adjustable, high TR-BDF2 excitability are evident. While there is self-collision, the sphere is simulated as a plain sphere and the displacement is added in shader space. My plans for the future are first of all moving to an signed distance field SDF sphere instead of polygon for faster speeds and the possibility of far more verts in the sim as well as working on arbitrary collisions.
 
 ###
 Features
